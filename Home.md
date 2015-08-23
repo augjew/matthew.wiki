@@ -1,1 +1,1 @@
-Welcome to the matthew wiki! Start edition the extension of opencart `<a target="_blank" href=http://www.aug.so><img src=http://aug.so/image/data/A_Logo/En_Cn_logo.png border=0 alt="金銀搜"></a>`
+Welcome to the matthew wiki! Start editing the extension of opencart for website [AUG Jewellery and Diamond](http://aug.so)
